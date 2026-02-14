@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: authservice
+jwt:
+  secret: "9a67471a7f4e416b612239d2264dca45646018c903a42023737e283a0093885d"
